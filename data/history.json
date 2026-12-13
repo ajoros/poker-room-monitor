@@ -35582,5 +35582,13 @@
     "waitlist_players_1_3": 1,
     "active_tables": 1,
     "waitlist_players": 7
+  },
+  {
+    "ts": "2026-12-13T15:36:25-08:00",
+    "ts_label": "Dec 13 3:36pm",
+    "active_tables_1_3": 7,
+    "waitlist_players_1_3": 1,
+    "active_tables": 1,
+    "waitlist_players": 7
   }
 ]
