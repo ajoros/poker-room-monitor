@@ -1,21 +1,5 @@
 [
   {
-    "ts": "2026-11-18T04:45:12-08:00",
-    "ts_label": "Nov 18 4:45am",
-    "active_tables_1_3": 1,
-    "waitlist_players_1_3": 0,
-    "active_tables": 1,
-    "waitlist_players": 0
-  },
-  {
-    "ts": "2026-11-18T04:45:25-08:00",
-    "ts_label": "Nov 18 4:45am",
-    "active_tables_1_3": 1,
-    "waitlist_players_1_3": 0,
-    "active_tables": 1,
-    "waitlist_players": 0
-  },
-  {
     "ts": "2026-11-18T04:55:25-08:00",
     "ts_label": "Nov 18 4:55am",
     "active_tables_1_3": 1,
@@ -35588,6 +35572,14 @@
     "ts_label": "Dec 18 4:40am",
     "active_tables_1_3": 3,
     "waitlist_players_1_3": 0,
+    "active_tables": 0,
+    "waitlist_players": 0
+  },
+  {
+    "ts": "2026-12-18T04:50:21-08:00",
+    "ts_label": "Dec 18 4:50am",
+    "active_tables_1_3": 2,
+    "waitlist_players_1_3": 1,
     "active_tables": 0,
     "waitlist_players": 0
   }
