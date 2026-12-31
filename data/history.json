@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-01T08:55:57-08:00",
-    "ts_label": "Dec 1 8:55am",
-    "active_tables_1_3": 1,
-    "waitlist_players_1_3": 3,
-    "active_tables": 0,
-    "waitlist_players": 3
-  },
-  {
     "ts": "2026-12-01T09:05:57-08:00",
     "ts_label": "Dec 1 9:05am",
     "active_tables_1_3": 2,
@@ -33918,5 +33910,13 @@
     "waitlist_players_1_3": 1,
     "active_tables": 1,
     "waitlist_players": 6
+  },
+  {
+    "ts": "2026-12-31T09:05:37-08:00",
+    "ts_label": "Dec 31 9:05am",
+    "active_tables_1_3": 4,
+    "waitlist_players_1_3": 1,
+    "active_tables": 1,
+    "waitlist_players": 5
   }
 ]
